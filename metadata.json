@@ -1,0 +1,6 @@
+{
+  "name": "Dream Bedroom Studio",
+  "description": "Estúdio 2.5D de montagem organizada e exportação em vídeo de quartos infantis dos sonhos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
